@@ -14,6 +14,7 @@ services:
     restart: always
     ports:
       - '80:80'
+      - '8443:8443'    # новый HTTPS-порт сайта (внутренний)
     volumes:
       - ./frontend/:/home/app/frontend
       - ./tetris/:/home/app/tetris
