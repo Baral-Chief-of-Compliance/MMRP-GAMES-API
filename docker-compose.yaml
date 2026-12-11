@@ -21,3 +21,4 @@ services:
       - ./tetris_without_music/:/home/app/tetris_without_sound
       - ./mario/:/home/app/mario
       - /var/www/certbot:/var/www/certbot:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro
